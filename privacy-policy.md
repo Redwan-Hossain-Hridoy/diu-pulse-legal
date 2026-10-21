@@ -1,7 +1,7 @@
 # DIU Pulse — Privacy Policy
 
 **Version:** 1.0
-**Last updated:** 18 October 2026
+**Last updated:** 20 October 2026
 
 This Privacy Policy explains what personal information the **DIU Pulse: Smart Events and Club Activities Hub** mobile app ("DIU Pulse", "the app", "we", "us") collects, why we collect it, who can see it, how long we keep it, and the choices you have.
 
@@ -133,6 +133,9 @@ We may disclose information if the law requires it, or where it is needed to pro
 | Your Going mark | Until you undo it, the event is deleted, or you delete your account |
 | Saved events | Until you remove them or the event is deleted |
 | Reports and the Activity Log | 180 days |
+| Alerts in the app (notification list) | 30 days, or earlier when the event is deleted |
+| A phone's push-notification token | Until you sign out on that phone, or 60 days after the app was last used on it |
+| Sign-ups that were never finished (email verified, profile not completed) | Deleted after 24 hours |
 | Record of accepting the Terms & Privacy Policy | As long as your account exists |
 | Hosting providers' technical logs | For the short period set by each provider |
 
@@ -156,9 +159,9 @@ If an Admin's role is removed, their account becomes a normal User account and i
 You can delete your account at any time:
 
 - **In the app:** Settings > **Delete account**.
-- **Without the app:** send an email to [hossain78.cse@gmail.com](mailto:hossain78.cse@gmail.com) from your registered email address with the subject "Delete my DIU Pulse account".
+- **Without the app:** send an email to [hossain78.cse@gmail.com](mailto:hossain78.cse@gmail.com) from your registered email address with the subject "Delete my DIU Pulse account". We delete the account and reply within 30 days.
 
-Deleting your account permanently removes your profile, Going marks, saved events, notification preferences and push-notification token. Events you posted as an Admin stay until they expire. The Original Super Admin must first transfer that status to another Super Admin.
+Deleting your account permanently removes your profile, Going marks, saved events, notification preferences and push-notification token. Events you posted as an Admin stay until they expire. If you were an Admin or Super Admin, the Activity Log keeps your name on the actions you took, and a note that your staff account was deleted, for 180 days. The Original Super Admin must first transfer that status to another Super Admin.
 
 We may keep a limited record only when the law requires it or to prevent abuse, and we will tell you if that applies.
 
