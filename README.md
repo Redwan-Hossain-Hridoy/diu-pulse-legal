@@ -2,8 +2,8 @@
 
 **Smart Events and Club Activities Hub** — one place for the events and activities of Daffodil International University's clubs and institutes.
 
-- [Privacy Policy](privacy-policy.html)
-- [Terms & Conditions](terms-and-conditions.html)
+- [Privacy Policy](https://redwan-hossain-hridoy.github.io/diu-pulse-legal/privacy-policy.html)
+- [Terms & Conditions](https://redwan-hossain-hridoy.github.io/diu-pulse-legal/terms-and-conditions.html)
 
 Questions or account deletion requests: [hossain78.cse@gmail.com](mailto:hossain78.cse@gmail.com)
 
