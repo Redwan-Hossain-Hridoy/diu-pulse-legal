@@ -1,7 +1,7 @@
 # DIU Pulse — Terms & Conditions
 
-**Version:** 1.0
-**Last updated:** 18 October 2026
+**Version:** 1.1
+**Last updated:** 1 December 2026
 
 Please read these Terms & Conditions ("Terms") before using the **DIU Pulse: Smart Events and Club Activities Hub** mobile app ("DIU Pulse", "the app", "we", "us"). By ticking the agreement box during registration, or by signing in and using the app, you agree to these Terms and to our [Privacy Policy](privacy-policy.html). If you do not agree, please do not use the app.
 
@@ -9,7 +9,7 @@ Please read these Terms & Conditions ("Terms") before using the **DIU Pulse: Sma
 
 ## 1. About DIU Pulse
 
-DIU Pulse brings the events and activities of Daffodil International University's clubs and institutes ("organizers") together in one place. You can discover, filter, save and share events, mark that you are going, and receive reminders.
+DIU Pulse brings the events and activities of Daffodil International University's clubs and institutes ("organizers") together in one place. You can discover, filter and share events, mark the ones you are interested in, and receive reminders.
 
 DIU Pulse is developed by **Md. Redwan Hossain Hridoy** as a Final Year Design Project in the Department of Computer Science and Engineering, Daffodil International University (DIU). Unless DIU announces otherwise, it is **not an official service of Daffodil International University**. Each event is the responsibility of the organizer that posts it.
 
@@ -28,7 +28,7 @@ You must give true and accurate information when registering. Each person may ha
 ## 3. Your account
 
 - Keep your password private. You are responsible for everything done through your account.
-- You can change your mobile number in Settings. To correct your name, ID, department or email, contact us through Help & Support.
+- Users can change their name in Settings; Admins and Super Admins can change their mobile number. To correct anything else, contact us through Help & Support.
 - If you think someone else has used your account, change your password immediately and contact us.
 - When you leave DIU, or when an Admin's appointment ends, the account or role may be changed or removed.
 
@@ -54,39 +54,39 @@ When you post or edit an event, you confirm that:
 
 1. **It is accurate.** The title, date, time, venue, organizer and category are correct. If plans change, you update the event or mark it **Cancelled** or **Postponed** promptly.
 2. **It is allowed.** It follows the rules of Daffodil International University and the laws of Bangladesh. It contains no hate speech, harassment, discrimination, sexually explicit or violent content, misleading information, or material that could put anyone at risk.
-3. **You have the rights.** You own or have permission to use every photo, text and logo you upload. You have permission from people who can be clearly identified in photos where that is required.
-4. **Links are safe.** Registration links (for example Google Forms) and video links (YouTube, Facebook or Google Drive) are relevant to the event, safe, and do not lead to scams, malware or inappropriate content. External registration forms should ask only for information the event really needs.
+3. **You have the rights.** You own or have permission to use every photo, video, text and logo you publish. You have permission from people who can be clearly identified in photos and videos where that is required, and from every **contact person** you list on your organizer page to show their details.
+4. **Links are safe.** Registration links (for example Google Forms) and video links (for example YouTube, Facebook, Instagram, TikTok, Vimeo or Google Drive) are relevant to the event, safe, and do not lead to scams, malware or inappropriate content. External registration forms should ask only for information the event really needs.
 5. **It belongs to your organizer.** Admins post only for the club or institute they were appointed to.
+6. **Messages are about the event.** Messages to interested people (at most 3 per event per day) are short, factual updates about that event, never advertising.
 
 You keep ownership of the content you post. You give DIU Pulse permission to store it and show it to app users until it is deleted.
 
 ---
 
-## 6. The "Going" feature and attendee information
+## 6. The "Interested" feature
 
-- **For Users:** when you tap **Going**, you agree that the event's organizer can see your name, Student/Employee ID, department or office, user type and email address. Your mobile number is not shared. You can undo **Going** until the event starts.
-- **For Admins and Super Admins:** attendee lists, on screen or downloaded as PDF, may be used **only** to manage that event, for example for attendance, seating or event-related communication. You must not publish them, share them with anyone outside your organizer, or use them for any other purpose. Delete downloaded copies within 30 days after the event.
-
-Misuse of attendee information is a serious breach of these Terms.
+- **For Users:** tapping **Interested** gives you reminders and change alerts for that event. **Interested is not registration**: if an event needs registration, use its Register link. Nobody else, including the event's organizer, sees who or how many people are interested. You can remove the mark until the event ends.
+- **For Admins and Super Admins:** DIU Pulse does not show who or how many people are interested in your event; use a registration form if you need attendee details or numbers.
+- **Feedback:** after an event, people who marked it Interested can rate it (1–5 stars) with an optional comment. Ratings are anonymous. Comments must follow section 4; an Admin may hide and a Super Admin may delete an abusive comment.
 
 ---
 
 ## 7. Automatic deletion
 
-To keep the app current and protect storage, events are deleted automatically **24 hours after they end**, together with their photos, attendee (Going) lists and related notifications. Unpublished drafts are deleted after 30 days without edits. Please keep your own copies of anything you need.
+To keep the app current and protect storage, events are deleted automatically **24 hours after they end**, together with their photos, ratings, comments, messages and related notifications. Draft events are deleted 24 hours after their planned end, or after 60 days without edits, whichever comes first. Please keep your own copies of anything you need.
 
 ---
 
 ## 8. Notifications
 
-The app can send verification codes, event alerts and reminders. You can choose what you receive, set quiet hours, or turn notifications off in Settings or in your phone's settings. Messages about your account's security may still be sent.
+The app can send verification codes, event alerts, reminders, messages from organizers of events you marked Interested, and university announcements from the Super Admins. You can choose what you receive, set quiet hours, or turn notifications off in Settings or in your phone's settings. Messages about your account's security may still be sent.
 
 ---
 
 ## 9. Reporting, moderation and suspension
 
 - Any user can **report** an event they believe breaks these Terms. Super Admins review reports.
-- Super Admins may edit, hide or delete any event, and may remove an Admin's role, if these Terms are broken.
+- Super Admins may edit, **unpublish** (move back to drafts while a report is reviewed), hide or delete any event, and may remove an Admin's role, if these Terms are broken.
 - We may suspend or delete accounts that seriously or repeatedly break these Terms, misuse other people's information, or put the community at risk. Where appropriate, we will tell you why.
 
 ---
